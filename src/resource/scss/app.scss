@@ -1,0 +1,7 @@
+@use 'variables';
+.test {
+    font-size: 1rem;
+}
+h1 {
+    color: variables.$green-color;
+}
